@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rameshraj Bhattarai | Computer Engineering & AI Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="orb orb-cyan" aria-hidden="true"></div>
+  <div class="orb orb-indigo" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Rameshraj Bhattarai Home">
+        <svg class="logo-svg" width="44" height="44" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="rrbGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#22d3ee" />
+              <stop offset="100%" stop-color="#6366f1" />
+            </linearGradient>
+          </defs>
+          <polygon points="32,3 57,17.5 57,46.5 32,61 7,46.5 7,17.5" fill="rgba(15,23,42,0.85)" stroke="url(#rrbGrad)" stroke-width="2.5" />
+          <text x="32" y="38.5" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="19" letter-spacing="1" fill="url(#rrbGrad)">RRB</text>
+        </svg>
+        <span class="brand-text">Rameshraj<span>.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="badge">
+            <span class="pulse-dot"></span>
+            Computer Engineering &bull; Data Science &amp; AI
+          </div>
+          <h1>Hi, I'm <span class="gradient-text">Rameshraj Bhattarai</span></h1>
+          <p class="hero-sub">
+            Computer Engineering candidate from Kantipur Engineering College (Batch 2021), passionate about
+            <strong>Machine Learning</strong>, <strong>Deep Learning</strong>, and building intelligent, modern web applications.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+          <div class="hero-meta">
+            <div><span class="meta-label">Location</span>Kirtipur, Kathmandu</div>
+            <div><span class="meta-label">College</span>Kantipur Engineering College</div>
+            <div><span class="meta-label">Status</span>Result Awaited</div>
+          </div>
+        </div>
+
+        <div class="hero-card glass reveal">
+          <div class="card-glow"></div>
+          <div class="monogram-showcase">
+            <svg width="110" height="110" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="rrbHero" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#22d3ee" />
+                  <stop offset="100%" stop-color="#818cf8" />
+                </linearGradient>
+              </defs>
+              <polygon points="32,3 57,17.5 57,46.5 32,61 7,46.5 7,17.5" fill="rgba(9,9,11,0.75)" stroke="url(#rrbHero)" stroke-width="2" />
+              <polygon points="32,9 51,20 51,44 32,55 13,44 13,20" fill="none" stroke="rgba(34,211,238,0.22)" stroke-width="1" />
+              <text x="32" y="38.5" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="18" letter-spacing="1.2" fill="url(#rrbHero)">RRB</text>
+            </svg>
+          </div>
+          <h3>AI &amp; Engineering Snapshot</h3>
+          <ul class="snapshot-list">
+            <li><span>Core Focus</span><strong>ML, Deep Learning &amp; Web</strong></li>
+            <li><span>Languages</span><strong>C, C++, Python, Web</strong></li>
+            <li><span>Training</span><strong>Broadway Infosys &amp; TechAxis</strong></li>
+            <li><span>Spoken</span><strong>Nepali &bull; English &bull; Hindi</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2>Bridging Engineering Foundations with Modern AI</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass card reveal">
+            <h3>Professional Profile</h3>
+            <p>
+              I am a Computer Engineering candidate awaiting bachelor's results from
+              <strong>Kantipur Engineering College, Dhapakhel, Lalitpur</strong> (started 2021).
+              I bring a broad academic foundation in programming, computer hardware, software systems,
+              databases, and networking.
+            </p>
+            <p>
+              I have completed professional training in <strong>Artificial Intelligence</strong> at
+              <strong>Broadway Infosys</strong> and <strong>Data Science</strong> at <strong>TechAxis</strong>.
+              My academic project experience includes handwritten digit recognition using CNN and credit card
+              fraud detection using machine learning models.
+            </p>
+          </div>
+
+          <div class="about-side">
+            <div class="glass card reveal">
+              <h3>Academic Strengths</h3>
+              <ul class="check-list">
+                <li>Hands-on laboratory exposure across hardware and software aspects of computing.</li>
+                <li>Collaborative group projects strengthening teamwork, communication, and task management.</li>
+                <li>Strong problem-solving mindset, discipline, and persistence toward deadlines.</li>
+              </ul>
+            </div>
+
+            <div class="glass card reveal quick-info">
+              <div class="info-item">
+                <span>Full Name</span>
+                <strong>Rameshraj Bhattarai</strong>
+              </div>
+              <div class="info-item">
+                <span>Date of Birth</span>
+                <strong>2061/06/05 B.S.</strong>
+              </div>
+              <div class="info-item">
+                <span>Location</span>
+                <strong>Kirtipur, Kathmandu</strong>
+              </div>
+              <div class="info-item">
+                <span>Languages</span>
+                <strong>Nepali, English, Hindi</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Capabilities</span>
+          <h2>Skills &amp; Technical Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass card skill-card reveal">
+            <div class="skill-icon">ML</div>
+            <h3>Machine Learning</h3>
+            <p>Supervised classification, model evaluation, preprocessing, and predictive pipelines including MLP and LightGBM.</p>
+            <div class="tags">
+              <span>Scikit-Learn</span>
+              <span>LightGBM</span>
+              <span>MLP</span>
+              <span>Feature Engineering</span>
+            </div>
+          </div>
+
+          <div class="glass card skill-card reveal">
+            <div class="skill-icon">DL</div>
+            <h3>Deep Learning</h3>
+            <p>Neural networks and image classification architectures with hands-on work in Convolutional Neural Networks (CNN).</p>
+            <div class="tags">
+              <span>CNN</span>
+              <span>Image Classification</span>
+              <span>Neural Networks</span>
+              <span>Python</span>
+            </div>
+          </div>
+
+          <div class="glass card skill-card reveal">
+            <div class="skill-icon">&lt;/&gt;</div>
+            <h3>Web Development</h3>
+            <p>Responsive, accessible, and interactive user interfaces designed for clean presentation and smooth user experience.</p>
+            <div class="tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>UI Design</span>
+            </div>
+          </div>
+
+          <div class="glass card skill-card reveal">
+            <div class="skill-icon">DB</div>
+            <h3>Data &amp; Tools</h3>
+            <p>Strong base in programming languages, database management systems, and computer networking fundamentals.</p>
+            <div class="tags">
+              <span>C / C++</span>
+              <span>Python</span>
+              <span>DBMS</span>
+              <span>Networking</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collapsible IOE-TU Core Foundations -->
+        <div class="glass accordion reveal">
+          <button class="accordion-toggle" id="coreToggle" aria-expanded="false">
+            <span>Core Computer Engineering Subjects (IOE &ndash; Tribhuvan University)</span>
+            <span class="accordion-icon" id="coreIcon">+</span>
+          </button>
+          <div class="accordion-content" id="coreContent">
+            <div class="tags core-tags">
+              <span>Digital Logic</span>
+              <span>Microprocessors</span>
+              <span>Computer Organization &amp; Architecture</span>
+              <span>Operating Systems</span>
+              <span>Software Engineering</span>
+              <span>Embedded Systems</span>
+              <span>Database Management Systems</span>
+              <span>Computer Networks</span>
+              <span>Data Structures &amp; Algorithms</span>
+              <span>Probability &amp; Statistics</span>
+              <span>Theory of Computation</span>
+              <span>Computer Graphics</span>
+              <span>Data Communication</span>
+              <span>Internet &amp; Intranet Technologies</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Work</span>
+          <h2>Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="glass card project-card reveal">
+            <div class="project-badge">Deep Learning &bull; Computer Vision</div>
+            <h3>Handwritten Digit Recognition Using CNN</h3>
+            <p>
+              Academic project applying a Convolutional Neural Network (CNN) to accurately recognize
+              handwritten digits using deep learning and image classification concepts.
+            </p>
+            <div class="tags">
+              <span>Python</span>
+              <span>CNN</span>
+              <span>Deep Learning</span>
+              <span>Image Classification</span>
+            </div>
+            <button class="btn btn-outline open-modal" data-project="cnn">View Details</button>
+          </article>
+
+          <article class="glass card project-card reveal">
+            <div class="project-badge">Machine Learning &bull; FinTech</div>
+            <h3>Credit Card Fraud Detection</h3>
+            <p>
+              Machine learning system classifying credit card transactions as legitimate or fraudulent
+              using Multilayer Perceptron (MLP) and LightGBM as independent models with an interactive UI.
+            </p>
+            <div class="tags">
+              <span>Python</span>
+              <span>MLP</span>
+              <span>LightGBM</span>
+              <span>Interactive UI</span>
+            </div>
+            <button class="btn btn-outline open-modal" data-project="fraud">View Details</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey Section -->
+    <section id="journey" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Timeline</span>
+          <h2>My Engineering Journey</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass card timeline-content">
+              <span class="timeline-date">2021 &ndash; Present</span>
+              <h3>Bachelor of Computer Engineering</h3>
+              <p class="timeline-org">Kantipur Engineering College, Dhapakhel, Lalitpur (IOE &ndash; TU)</p>
+              <p>Started engineering journey in 2021. Built a strong foundation in software, hardware, networking, DBMS, and AI. Status: <strong>Result Awaited</strong>.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass card timeline-content">
+              <span class="timeline-date">Completed</span>
+              <h3>Artificial Intelligence Training</h3>
+              <p class="timeline-org">Broadway Infosys</p>
+              <p>Professional training covering foundational AI concepts, machine learning workflows, and deep learning applications.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass card timeline-content">
+              <span class="timeline-date">Completed</span>
+              <h3>Data Science Training</h3>
+              <p class="timeline-org">TechAxis</p>
+              <p>Hands-on training in data preprocessing, exploratory analysis, statistical modeling, and predictive analytics with Python.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass card timeline-content">
+              <span class="timeline-date">Higher Secondary</span>
+              <h3>+2 (Higher Secondary Education)</h3>
+              <p class="timeline-org">Elite Secondary School, Surkhet</p>
+              <p>Completed higher secondary education building the academic groundwork for engineering studies.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Connect</span>
+          <h2>Get In Touch</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass card reveal">
+            <h3>Direct Channels</h3>
+            <p class="contact-desc">
+              Have a project idea, collaboration opportunity, or question? Reach out directly via WhatsApp or Gmail.
+            </p>
+
+            <div class="contact-item">
+              <div>
+                <span class="meta-label">Gmail</span>
+                <strong id="emailText">ramesraj7863@gmail.com</strong>
+              </div>
+              <button class="copy-btn" data-copy="ramesraj7863@gmail.com">Copy</button>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="meta-label">WhatsApp</span>
+                <strong id="waText">+977 9705381320</strong>
+              </div>
+              <button class="copy-btn" data-copy="+977 9705381320">Copy</button>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="meta-label">Location</span>
+                <strong>Kirtipur, Kathmandu, Nepal</strong>
+              </div>
+            </div>
+          </div>
+
+          <form class="glass card contact-form reveal" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" placeholder="e.g., Sita Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Your Email (Optional for WhatsApp)</label>
+              <input type="email" id="senderEmail" placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="button" id="sendWhatsApp" class="btn btn-whatsapp">Send via WhatsApp</button>
+              <button type="button" id="sendGmail" class="btn btn-primary">Send via Gmail</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="rrbFoot" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#22d3ee" />
+              <stop offset="100%" stop-color="#6366f1" />
+            </linearGradient>
+          </defs>
+          <polygon points="32,3 57,17.5 57,46.5 32,61 7,46.5 7,17.5" fill="rgba(15,23,42,0.85)" stroke="url(#rrbFoot)" stroke-width="2.5" />
+          <text x="32" y="38.5" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="19" letter-spacing="1" fill="url(#rrbFoot)">RRB</text>
+        </svg>
+        <span class="brand-text">Rameshraj Bhattarai</span>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Rameshraj Bhattarai. Built with passion in Nepal.</p>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal glass" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="project-badge" id="modalBadge"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <ul class="check-list" id="modalPoints"></ul>
+      <div class="tags" id="modalTags"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
